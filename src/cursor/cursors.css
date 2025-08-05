@@ -1,0 +1,71 @@
+.cursor-outer {
+  margin-left: -15px;
+  margin-top: -15px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #12c2e9;
+  box-sizing: border-box;
+  z-index: 10000000;
+  opacity: 0.5;
+  transition: all 0.08s ease-out;
+}
+
+.cursor-inner {
+  width: 8px;
+  height: 8px;
+  z-index: 10000001;
+  background-color: #12c2e9;
+  transition: width 0.3s ease-in-out, height 0.3s ease-in-out,
+    margin 0.3s ease-in-out, opacity 0.3s ease-in-out;
+}
+
+.mouse-cursor {
+  position: fixed;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  border-radius: 50%;
+  transform: translateZ(0);
+  visibility: visible;
+}
+.hovered.cursor-outer {
+  width: 70px;
+  height: 70px;
+  background-color: #12c2e9;
+  border: none;
+  opacity: 0.3;
+  transition: all 0.2s ease-out;
+  transform: translate(1217px, 812px);
+  margin-left: -35px;
+  margin-top: -35px;
+}
+
+.hovered.cursor-inner {
+  display: none;
+}
+
+/* ---------------------------------------------------------- */
+
+.progress-wrap {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.progress-wrap:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+.progress-circle path {
+  stroke: #12c2e9;
+  fill: none;
+  stroke-width: 4;
+  transition: stroke-dashoffset 0.1s linear;
+}
+
+.icon-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
